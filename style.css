@@ -1,0 +1,102 @@
+.side-text h1 {
+    color: antiquewhite;
+    font-size: 28px;
+    font-weight: 500px;
+line-height: 1.5;
+letter-spacing: 2px;
+}
+.side-text{
+    position: absolute;
+    top:70px;
+    left: 80px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Kumbh Sans', sans-serif;
+  background:linear-gradient(112deg,#102a2e 45%,#19a2ae 45.2%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+
+.card {
+  width: 350px;
+  background-color: #ffffff;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+
+.card-banner {
+  height: 140px;
+  background-color: #3cc7d6;
+  background-image: 
+    radial-gradient(circle, rgba(255, 255, 255, 0.25) 20%, transparent 20%),
+    radial-gradient(circle, rgba(255, 255, 255, 0.25) 20%, transparent 20%);
+  background-size: 40px 40px;
+  background-position: 0 0, 20px 20px;
+}
+
+
+.card-body {
+  padding: 0 20px 24px;
+}
+
+.profile-img {
+  width: 106px;
+  height: 106px;
+  border-radius: 50%;
+  border: 5px solid #ffffff;
+  margin-top: -53px;
+  margin-bottom: 18px;
+  object-fit: cover;      
+  object-position: center; 
+  background-color: #ffffff;
+}
+
+.name {
+  font-size: 18px;
+  font-weight: 700;
+  color: #2d3248;
+  margin-bottom: 8px;
+}
+
+.age {
+  font-weight: 400;
+  color: #6a6f81;
+  margin-left: 6px;
+}
+
+.city {
+  font-size: 14px;
+  color: #6a6f81;
+}
+.card-footer {
+  display: flex;
+  justify-content: space-around;
+  border-top: 1px solid #e8e9ec;
+  padding: 24px 16px;
+}
+
+.stat h3 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #2d3248;
+  margin-bottom: 4px;
+}
+
+.stat p {
+  font-size: 11px;
+  color: #6a6f81;
+  letter-spacing: 1.5px;
+}
